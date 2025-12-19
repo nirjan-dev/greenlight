@@ -3,3 +3,11 @@
 
 # Local data
 .data
+
+# env files
+
+.env
+
+# Logs
+logs
+*.log
